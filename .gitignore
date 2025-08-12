@@ -1,0 +1,176 @@
+# Build directories
+build/
+bin/
+obj/
+out/
+Release/
+Debug/
+RelWithDebInfo/
+MinSizeRel/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Generated files
+*.cmake
+!CMakeLists.txt
+
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+*.lai
+*.la
+
+# Executables
+*.exe
+*.out
+*.app
+test_*
+ingest_simulator
+quick_test
+edge_test
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+
+# Qt Creator
+CMakeLists.txt.user*
+
+# CLion
+.idea/
+
+# Conan
+conanfile.txt
+conandata.yml
+test_package/
+
+# vcpkg
+vcpkg_installed/
+
+# Package files
+*.tar.gz
+*.zip
+*.7z
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Coverage files
+*.gcov
+*.gcda
+*.gcno
+coverage/
+*.lcov
+
+# Profiling files
+*.prof
+gmon.out
+
+# Documentation build
+docs/_build/
+docs/html/
+docs/latex/
+*.pdf
+
+# Test outputs
+Testing/
+*.xml
+
+# Backup files
+*.bak
+*.orig
+*.rej
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Installation directories
+install/
+prefix/
+
+# Dependency directories
+deps/
+third_party/
+external/
+
+# Package manager files
+node_modules/
+.npm
+.yarn/
+
+# Python files (if any scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+
+# Rust files (if any)
+target/
+Cargo.lock
+
+# Local environment
+.env
+.env.local
+
+# IDE specific
+*.iml
+.idea/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/c_cpp_properties.json
